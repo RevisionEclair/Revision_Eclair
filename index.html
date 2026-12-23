@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Révision Éclair — Colle ton cours, Lumi en fait un quiz</title>
-<meta name="description" content="Révision Éclair transforme ton cours en quiz en quelques secondes, te corrige comme une vraie copie et te le ressort juste avant que tu l'oublies. Gratuit sur iPhone.">
+<meta name="description" content="Révision Éclair transforme ton cours en quiz en quelques secondes, te corrige comme une vraie copie et te le ressort juste avant que tu l'oublies. Gratuit sur iPhone et Android.">
 <meta name="apple-itunes-app" content="app-id=6829720726">
 <meta property="og:title" content="Révision Éclair — Ton cours devient un quiz">
-<meta property="og:description" content="Colle ton cours, Lumi en fait un quiz noté sur 20. Gratuit sur iPhone, Android fin novembre.">
+<meta property="og:description" content="Colle ton cours, Lumi en fait un quiz noté sur 20. Gratuit sur iPhone et Android.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#FFFDF6">
 <link rel="icon" href="Lumi/Lumi-icone-app.png">
@@ -186,19 +186,6 @@
   .why .postit p{font-size:15px;}
   .why .postit .hand{font-size:28px;line-height:1.1;display:block;margin-bottom:8px;}
 
-  /* ── ANDROID ── */
-  .android{padding-bottom:64px;}
-  .android .card{max-width:640px;margin:0 auto;padding:26px 22px;text-align:center;}
-  .android h2{font-size:26px;}
-  .android .lead{margin:0 auto 18px;}
-  .form{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto;}
-  .form input{font-family:inherit;font-size:15px;padding:14px;border:2px solid var(--ink);border-radius:var(--r-md);box-shadow:0 3px 0 var(--ink);text-align:center;background:var(--surface);color:var(--ink);}
-  .form input:focus{outline:none;background:var(--primary-soft);}
-  .form-err{display:none;color:var(--stylo);font-size:13px;}
-  .form-legal{font-size:12px;color:var(--soft);}
-  .ok{display:none;flex-direction:column;align-items:center;gap:6px;}
-  .ok.on{display:flex;}
-  .ok .hand{font-size:30px;color:var(--success);}
 
   /* ── FINAL ── */
   .final{background:linear-gradient(170deg,var(--navy),var(--navy-deep));border-top:2px solid var(--ink);padding-top:64px;padding-bottom:40px;color:#fff;text-align:center;}
@@ -227,7 +214,6 @@
     .why-grid .postit:nth-child(3){transform:rotate(-1deg);}
     .demo-card{padding:34px;}
     .copie-lumi{width:150px;height:150px;right:-40px;bottom:-46px;}
-    .android .card{padding:40px;}
   }
 </style>
 </head>
@@ -236,24 +222,28 @@
 <!-- NAV -->
 <nav class="nav">
   <a class="brand" href="#"><span class="brand-ico"><img src="Lumi/Lumi-icone-app.png" alt=""></span>Révision Éclair</a>
-  <a class="btn btn-ink nav-cta" href="https://apps.apple.com/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8">Télécharger</a>
+  <a class="btn btn-ink nav-cta" href="https://apps.apple.com/fr/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8">Télécharger</a>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
   <div class="inner">
     <div>
-      <span class="pastille green">● Disponible sur iPhone · gratuit</span>
+      <span class="pastille green">● Disponible sur iPhone et Android · gratuit</span>
       <h1>T'as un contrôle demain&nbsp;?<br><span class="surligne">Colle ton cours.</span></h1>
       <p class="lead">Lumi en fait un quiz en quelques secondes, te corrige comme une vraie copie, et te le ressort juste avant que tu l'oublies.</p>
       <div class="cta-row">
-        <a class="btn btn-store" href="https://apps.apple.com/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8" aria-label="Télécharger Révision Éclair sur l'App Store">
+        <a class="btn btn-store" href="https://apps.apple.com/fr/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8" aria-label="Télécharger Révision Éclair sur l'App Store">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.15-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.59-.75 2.99-.75 1.4 0 1.79.75 3.01.72 1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.45-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.03.08 2.07-.52 2.71-1.29z"/></svg>
           <span class="st"><small>Télécharger dans</small><b>l'App Store</b></span>
         </a>
+        <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=fr.revisioneclair.app" aria-label="Télécharger Révision Éclair sur Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14-8.8c.6-.4.6-1.4 0-1.8l-14-8.8C5.9 1.9 5 2.4 5 3.2z"/></svg>
+          <span class="st"><small>Disponible sur</small><b>Google Play</b></span>
+        </a>
         <a class="btn btn-ghost" href="#demo">Essayer ici</a>
       </div>
-      <p class="hero-note"><b>5 quiz par jour gratuits.</b> Android : fin novembre.</p>
+      <p class="hero-note"><b>5 quiz par jour gratuits.</b></p>
     </div>
 
     <div class="copie-wrap">
@@ -271,7 +261,7 @@
         <div class="copie-com">pas mal. encore un passage et c'est à toi.</div>
         <div class="copie-sign">— Lumi</div>
         <div class="copie-pills">
-          <span class="pastille gold">+40 XP</span>
+          <span class="pastille gold">+60 XP</span>
           <span class="pastille">révision dans 3 jours</span>
         </div>
       </div>
@@ -365,37 +355,22 @@
   </div>
 </section>
 
-<!-- ANDROID -->
-<section class="android" id="android">
-  <div class="inner">
-    <div class="card">
-      <span class="pastille gold">Android · fin novembre</span>
-      <h2 style="margin-top:14px;">T'es sur Android ?</h2>
-      <p class="lead">L'app arrive sur Google Play fin novembre. Laisse ton email, tu reçois le lien le jour de la sortie. Un seul mail.</p>
-      <div class="form" id="aForm">
-        <input type="email" id="aEmail" placeholder="ton.email@exemple.fr" autocomplete="email">
-        <button class="btn btn-primary" id="aBtn" onclick="joinAndroid()">Préviens-moi</button>
-        <div class="form-err" id="aErr"></div>
-        <div class="form-legal">En t'inscrivant, tu acceptes la <a href="confidentialite.html">politique de confidentialité</a>.</div>
-      </div>
-      <div class="ok" id="aOk">
-        <span class="hand">c'est noté.</span>
-        <span style="font-size:14px;color:var(--soft);">Tu reçois le lien dès que l'app est sur Google Play.</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FINAL -->
 <section class="final">
   <div class="inner">
     <img src="Lumi/lumi-idle.png" alt="">
     <h2>Ton prochain contrôle mérite mieux qu'une relecture.</h2>
     <span class="hand">je t'attends.</span>
-    <a class="btn btn-store" href="https://apps.apple.com/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8" aria-label="Télécharger Révision Éclair sur l'App Store">
+    <div class="cta-row" style="justify-content:center">
+    <a class="btn btn-store" href="https://apps.apple.com/fr/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8" aria-label="Télécharger Révision Éclair sur l'App Store">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.15-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.59-.75 2.99-.75 1.4 0 1.79.75 3.01.72 1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.45-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.03.08 2.07-.52 2.71-1.29z"/></svg>
       <span class="st"><small>Télécharger dans</small><b>l'App Store</b></span>
     </a>
+    <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=fr.revisioneclair.app" aria-label="Télécharger Révision Éclair sur Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14-8.8c.6-.4.6-1.4 0-1.8l-14-8.8C5.9 1.9 5 2.4 5 3.2z"/></svg>
+          <span class="st"><small>Disponible sur</small><b>Google Play</b></span>
+        </a>
+    </div>
     <footer>
       <p>Révision Éclair · pour les lycéens, de la seconde à la terminale · réservé aux 15 ans et plus · fait en France</p>
       <p><a href="confidentialite.html">Politique de confidentialité</a> · <a href="mailto:revisioneclair@gmail.com">Contact et assistance</a></p>
@@ -404,8 +379,8 @@
 </section>
 
 <script>
-const FORMSPREE_URL = "https://formspree.io/f/mvznbwyw";
-const APP_URL = "https://apps.apple.com/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8";
+const APP_URL = /android/i.test(navigator.userAgent) ? "https://play.google.com/store/apps/details?id=fr.revisioneclair.app" : "https://apps.apple.com/fr/app/apple-store/id6829720726?pt=129725537&ct=site&mt=8";
+document.querySelector(".nav-cta").href = APP_URL;
 
 const EXAMPLES = {
   svt: {
@@ -509,34 +484,6 @@ function showEnd(total){
     <a class="btn btn-primary" href="${APP_URL}">Le faire sur mon cours</a>`;
   end.style.display = '';
   end.scrollIntoView({behavior:'smooth', block:'center'});
-}
-
-function joinAndroid(){
-  const inp = document.getElementById('aEmail');
-  const err = document.getElementById('aErr');
-  const email = inp.value.trim();
-  err.style.display = 'none';
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-    err.textContent = "Cet email ne marche pas. Vérifie-le.";
-    err.style.display = 'block';
-    return;
-  }
-  const btn = document.getElementById('aBtn');
-  btn.textContent = "Envoi..."; btn.disabled = true;
-  fetch(FORMSPREE_URL, {
-    method:"POST",
-    headers:{"Accept":"application/json","Content-Type":"application/json"},
-    body: JSON.stringify({ type:"ANDROID - PRÉVENIR À LA SORTIE", email, source:"Site Révision Éclair", _subject:"Nouvelle inscription Android" })
-  })
-  .then(r=>{
-    if(r.ok){ document.getElementById('aForm').style.display='none'; document.getElementById('aOk').classList.add('on'); }
-    else throw 0;
-  })
-  .catch(()=>{
-    btn.textContent = "Réessaie"; btn.disabled = false;
-    err.textContent = "L'envoi n'a pas marché. Réessaie dans un instant.";
-    err.style.display = 'block';
-  });
 }
 
 pickExample('svt');

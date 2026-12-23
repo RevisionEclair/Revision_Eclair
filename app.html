@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Révision Éclair</title>
+<meta property="og:title" content="Révision Éclair — Ton cours devient un quiz">
+<meta property="og:description" content="Gratuit sur iPhone et Android.">
+<script>
+// Envoie vers le bon store. ?c=nom garde le nom de campagne App Store.
+const c = (new URLSearchParams(location.search).get('c') || 'lien').replace(/[^a-z0-9_]/gi,'').slice(0,30);
+const ua = navigator.userAgent;
+let u = 'index.html';
+if (/android/i.test(ua)) u = 'https://play.google.com/store/apps/details?id=fr.revisioneclair.app';
+else if (/iphone|ipad|ipod/i.test(ua)) u = 'https://apps.apple.com/fr/app/apple-store/id6829720726?pt=129725537&ct=' + c + '&mt=8';
+location.replace(u);
+</script>
+</head>
+<body><p><a href="index.html">Révision Éclair</a></p></body>
+</html>
